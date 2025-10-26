@@ -1,0 +1,24 @@
+body {
+    margin: 0;
+}
+
+.header {
+    background-color: red;
+    height: 80px;
+    text-align: center;
+    color: white;
+}
+
+.main {
+    background-color: blue;
+    height: 500px;
+    text-align: center;
+    color: white;
+}
+
+.footer {
+    background-color: black;
+    height: 80px;
+    text-align: center;
+    color: white;
+}
